@@ -1,5 +1,5 @@
-def add_task(name,description,tasks):
-    new_task = {"name":name, "description":description, "done":False}
+def add_task(name,description,tasks,due_date):
+    new_task = {"name":name, "description":description, "due date": due_date, "done":False}
     tasks.append(new_task)
     return tasks
 
